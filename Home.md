@@ -46,13 +46,13 @@ Alternating current (AC) is an electric current which periodically reverses dire
 
 TRIAC, from triode for alternating current, is a generic trademark for a three terminal electronic component that conducts current in either direction when triggered. Its formal name is bidirectional triode thyristor or bilateral triode thyristor. A thyristor is analogous to a relay in that a small voltage induced current can control a much larger voltage and current. The illustration on the right shows the circuit symbol for a TRIAC where A1 is Anode 1, A2 is Anode 2, and G is Gate. Anode 1 and Anode 2 are normally termed Main Terminal 1 (MT1) and Main Terminal 2 (MT2) respectively.
 
-![TRIAC](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Triac_Quad_I.svg/800px-Triac_Quad_I.svg.png)
+![TRIAC](https://www.electronics-tutorials.ws/power/power19.gif)
 
 ## Diac:
 
 The DIAC is a diode that conducts electrical current only after its breakover voltage, VBO, has been reached momentarily. The term is an acronym of "diode for alternating current".
 
-![DIAC](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Diac.svg/800px-Diac.svg.png)
+![DIAC](https://www.elprocus.com/wp-content/uploads/2016/03/Construction-of-DIAC.png)
 
 ## References and Documents:
 
