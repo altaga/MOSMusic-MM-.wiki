@@ -46,7 +46,7 @@ Alternating current (AC) is an electric current which periodically reverses dire
 
 TRIAC, from triode for alternating current, is a generic trademark for a three terminal electronic component that conducts current in either direction when triggered. Its formal name is bidirectional triode thyristor or bilateral triode thyristor. A thyristor is analogous to a relay in that a small voltage induced current can control a much larger voltage and current. The illustration on the right shows the circuit symbol for a TRIAC where A1 is Anode 1, A2 is Anode 2, and G is Gate. Anode 1 and Anode 2 are normally termed Main Terminal 1 (MT1) and Main Terminal 2 (MT2) respectively.
 
-![TRIAC](https://www.electronics-tutorials.ws/power/power19.gif)
+![TRIAC](http://www.edgefx.in/wp-content/uploads/2015/06/TRIAC.jpg)
 
 ## Diac:
 
@@ -58,34 +58,14 @@ The DIAC is a diode that conducts electrical current only after its breakover vo
 
 Info for the Arduino boards: https://www.arduino.cc/en/Main/Boards
 
-Arduino Motor Shield: https://learn.adafruit.com/adafruit-motor-shield
+Sound Sensor Arduino: http://henrysbench.capnfatz.com/henrys-bench/arduino-sensors-and-input/arduino-sound-detection-sensor-tutorial-and-user-manual/
 
-Vivado FPGA: https://www.xilinx.com/support/university/vivado/vivado-workshops/Vivado-fpga-design-flow.html
+MOSFET: https://www.electronics-tutorials.ws/transistor/tran_6.html
 
-Pynq Ultra96 Document: https://media.readthedocs.org/pdf/ultra96-pynq/latest/ultra96-pynq.pdf
+Triac and Diac: https://www.elprocus.com/diac-and-triac-working-and-characteristics/
 
-Hardware Ultra96 Document: http://zedboard.org/sites/default/files/documentations/Ultra96-HW-User-Guide-rev-1-0-V0_9_preliminary.pdf
-
-Projects from 96Boards: https://www.96boards.org/projects/
-
-Vivado Software Download: https://www.xilinx.com/support/download.html
-
-PetaLinux Ultra96 Document: http://zedboard.org/sites/default/files/documentations/Ultra96-GSG-v1_0.pdf
-
-Ultra96 Product Page: https://www.96boards.org/product/ultra96/
-
-Fast Fourier Transform: https://www.dspguide.com/ch12/2.htm
-
-Accident Bridge List: https://en.wikipedia.org/wiki/List_of_bridge_failures
-
-Curtin Living Labs: http://livinglabs.curtin.edu.au/#/
-
-Etcher to Flash SD Cards: https://www.balena.io/etcher/
+Infineon: https://www.infineon.com/
 
 Arduino Create WEB Platform: https://create.arduino.cc/
-
-FileZilla: https://filezilla-project.org/download.php?type=client
-
-Pushetta Documents: http://www.pushetta.com/
 
 
