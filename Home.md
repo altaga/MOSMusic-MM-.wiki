@@ -30,17 +30,17 @@ Infineon Technologies AG is a German semiconductor manufacturer founded on 1 Apr
 
 ![Infineon](https://upload.wikimedia.org/wikipedia/en/thumb/d/de/Infineon.svg/1200px-Infineon.svg.png)
 
-## MOSFET:
-
-The metal-oxide-semiconductor field-effect transistor (MOSFET, MOS-FET, or MOS FET) is a type of field-effect transistor (FET), most commonly fabricated by the controlled oxidation of silicon. It has an insulated gate, whose voltage determines the conductivity of the device. This ability to change conductivity with the amount of applied voltage can be used for amplifying or switching electronic signals.
-
-![mosfet](https://upload.wikimedia.org/wikipedia/commons/a/a5/MOSFET_Structure.png)
-
 ## AC:
 
 Alternating current (AC) is an electric current which periodically reverses direction, in contrast to direct current (DC) which flows only in one direction. Alternating current is the form in which electric power is delivered to businesses and residences, and it is the form of electrical energy that consumers typically use when they plug kitchen appliances, televisions, fans and electric lamps into a wall socket. A common source of DC power is a battery cell in a flashlight. The abbreviations AC and DC are often used to mean simply alternating and direct, as when they modify current or voltage.
 
 ![AC](https://i.stack.imgur.com/CsROQ.png)
+
+## MOSFET:
+
+The metal-oxide-semiconductor field-effect transistor (MOSFET, MOS-FET, or MOS FET) is a type of field-effect transistor (FET), most commonly fabricated by the controlled oxidation of silicon. It has an insulated gate, whose voltage determines the conductivity of the device. This ability to change conductivity with the amount of applied voltage can be used for amplifying or switching electronic signals.
+
+![mosfet](https://upload.wikimedia.org/wikipedia/commons/a/a5/MOSFET_Structure.png)
 
 ## Triac:
 
